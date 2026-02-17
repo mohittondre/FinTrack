@@ -1,4 +1,4 @@
-# 💸 BudgetFlow — Personal Expense Tracker
+# 💸 FinTrack — Personal Expense Tracker
 
 > A modern React based expense tracking web app to manage daily spending, monitor budget, and visualize financial habits.
 
@@ -102,10 +102,10 @@ src/
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/budgetflow.git
+git clone https://github.com/yourusername/FinTrack.git
 
 # Move into project
-cd budgetflow
+cd FinTrack
 
 # Install dependencies
 npm install
